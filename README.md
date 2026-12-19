@@ -110,8 +110,8 @@ MachineGuard/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Smart-Factory-Predictive-Maintenance.git
-cd Smart-Factory-Predictive-Maintenance
+git clone https://github.com/YOUR_USERNAME/MachineGuard.git
+cd MachineGuard
 ```
 
 **2. Create a virtual environment**
