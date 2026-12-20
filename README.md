@@ -140,6 +140,69 @@ pip install -r requirements.txt
 streamlit run dashboard/app.py
 ```
 
+## Troubleshooting
+
+### 1. PowerShell Script Execution Error
+
+If you get an error stating that script execution is disabled, run:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
+
+Then activate the virtual environment again:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+### 2. Python or Pip Not Recognized
+
+Check whether Python is installed and available:
+
+```powershell
+python --version
+pip --version
+```
+
+If Python is not recognized, install Python and ensure it is added to your system PATH.
+
+### 3. Required Module Not Found
+
+If you encounter a `ModuleNotFoundError`, activate the virtual environment and reinstall dependencies:
+
+```powershell
+pip install -r requirements.txt
+```
+
+### 4. Streamlit Command Not Found
+
+Run Streamlit through Python:
+
+```powershell
+python -m streamlit run dashboard/app.py
+```
+
+### 5. Model File Not Found
+
+Ensure the trained model exists at:
+
+```text
+models/best_model.joblib
+```
+
+The dashboard requires this saved model file to generate predictions.
+
+### 6. Port Already in Use
+
+If port 8501 is already occupied, run the dashboard using another port:
+
+```powershell
+streamlit run dashboard/app.py --server.port 8502
+```
+
+Open the local URL displayed in the terminal.
+
 ## Learning Outcomes
 
 - Understanding a real-world predictive maintenance problem
